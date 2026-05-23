@@ -1,0 +1,213 @@
+{
+  "numeric_features": [
+    "reporting_delay_days",
+    "month",
+    "latitude",
+    "longitude",
+    "suspected_cases",
+    "confirmed_cases",
+    "deaths",
+    "hospitalizations",
+    "recovery_count",
+    "avg_temperature",
+    "rainfall_mm",
+    "humidity",
+    "population",
+    "population_density",
+    "sanitation_index",
+    "vaccination_rate",
+    "hospitals",
+    "doctors",
+    "hospital_beds",
+    "severity_index"
+  ],
+  "categorical_features": [
+    "province",
+    "case_classification"
+  ],
+  "all_feature_names": [
+    "reporting_delay_days",
+    "month",
+    "latitude",
+    "longitude",
+    "suspected_cases",
+    "confirmed_cases",
+    "deaths",
+    "hospitalizations",
+    "recovery_count",
+    "avg_temperature",
+    "rainfall_mm",
+    "humidity",
+    "population",
+    "population_density",
+    "sanitation_index",
+    "vaccination_rate",
+    "hospitals",
+    "doctors",
+    "hospital_beds",
+    "severity_index",
+    "province_Balochistan",
+    "province_Khyber Pakhtunkhwa",
+    "province_Punjab",
+    "province_Sindh",
+    "case_classification_Confirmed",
+    "case_classification_Probable",
+    "case_classification_Suspected"
+  ],
+  "class_names": [
+    "Dengue Fever",
+    "Diarrheal Disease",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Influenza",
+    "Malaria",
+    "Polio",
+    "Tuberculosis",
+    "Typhoid"
+  ],
+  "provinces": [
+    "Balochistan",
+    "Khyber Pakhtunkhwa",
+    "Punjab",
+    "Sindh"
+  ],
+  "districts_by_province": {
+    "Balochistan": [
+      "Gwadar",
+      "Khuzdar",
+      "Quetta",
+      "Turbat"
+    ],
+    "Khyber Pakhtunkhwa": [
+      "Abbottabad",
+      "Mardan",
+      "Peshawar",
+      "Swat"
+    ],
+    "Punjab": [
+      "Faisalabad",
+      "Gujranwala",
+      "Lahore",
+      "Multan",
+      "Rawalpindi",
+      "Sialkot"
+    ],
+    "Sindh": [
+      "Hyderabad",
+      "Karachi",
+      "Larkana",
+      "Nawabshah",
+      "Sukkur"
+    ]
+  },
+  "case_classifications": [
+    "Confirmed",
+    "Probable",
+    "Suspected"
+  ],
+  "train_accuracy": 16.26,
+  "test_accuracy": 14.78,
+  "num_samples": 80199,
+  "architecture": "256 -> 128 -> 64 (ReLU, Adam)",
+  "confusion_matrix": [
+    [
+      436,
+      72,
+      16,
+      294,
+      55,
+      264,
+      32,
+      22,
+      591
+    ],
+    [
+      169,
+      83,
+      32,
+      432,
+      76,
+      248,
+      60,
+      26,
+      656
+    ],
+    [
+      163,
+      80,
+      28,
+      406,
+      73,
+      267,
+      51,
+      27,
+      687
+    ],
+    [
+      173,
+      87,
+      35,
+      408,
+      52,
+      280,
+      54,
+      21,
+      673
+    ],
+    [
+      140,
+      87,
+      25,
+      363,
+      326,
+      239,
+      49,
+      20,
+      533
+    ],
+    [
+      193,
+      58,
+      27,
+      340,
+      116,
+      386,
+      52,
+      16,
+      594
+    ],
+    [
+      169,
+      89,
+      29,
+      420,
+      48,
+      276,
+      48,
+      26,
+      678
+    ],
+    [
+      154,
+      88,
+      34,
+      428,
+      76,
+      264,
+      49,
+      31,
+      658
+    ],
+    [
+      166,
+      102,
+      27,
+      402,
+      66,
+      306,
+      64,
+      25,
+      624
+    ]
+  ]
+}
